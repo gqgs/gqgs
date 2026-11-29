@@ -1,4 +1,13 @@
 <!-- Locally hosted SVG cards; GitHub's #gh-*-mode-only fragments switch by site theme. -->
+## Research
+
+<p align="left">
+  <a href="https://github.com/gqgs/hyperbolic-honeycomb-census#gh-light-mode-only"><img src="assets/pins/hyperbolic-honeycomb-census.svg#gh-light-mode-only" alt="hyperbolic-honeycomb-census GitHub repository" width="400" /></a>
+  <a href="https://github.com/gqgs/hyperbolic-honeycomb-census#gh-dark-mode-only"><img src="assets/pins/hyperbolic-honeycomb-census-dark.svg#gh-dark-mode-only" alt="hyperbolic-honeycomb-census GitHub repository" width="400" /></a>
+</p>
+
+[Paper](https://github.com/gqgs/hyperbolic-honeycomb-census/blob/main/paper/manuscript.pdf) · [Lean proof](https://github.com/gqgs/hyperbolic-honeycomb-census/blob/main/research/formal/FixedMetricCensus.lean)
+
 ## Simple tools
 
 <p align="left">
