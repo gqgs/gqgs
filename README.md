@@ -8,6 +8,13 @@
 
 [Paper](https://github.com/gqgs/hyperbolic-honeycomb-census/blob/main/paper/manuscript.pdf) · [Lean proof](https://github.com/gqgs/hyperbolic-honeycomb-census/blob/main/research/formal/FixedMetricCensus.lean)
 
+<p align="left">
+  <a href="https://github.com/gqgs/971-honeycombs#gh-light-mode-only"><img src="assets/pins/971-honeycombs.svg#gh-light-mode-only" alt="971-honeycombs GitHub repository" width="400" /></a>
+  <a href="https://github.com/gqgs/971-honeycombs#gh-dark-mode-only"><img src="assets/pins/971-honeycombs-dark.svg#gh-dark-mode-only" alt="971-honeycombs GitHub repository" width="400" /></a>
+</p>
+
+[Paper](https://github.com/gqgs/971-honeycombs/blob/main/paper/manuscript.pdf) · [Lean proof](https://github.com/gqgs/971-honeycombs/tree/main/proof)
+
 ## Simple tools
 
 <p align="left">
