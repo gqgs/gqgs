@@ -1,22 +1,12 @@
 <!-- Locally hosted SVG cards; GitHub's #gh-*-mode-only fragments switch by site theme. -->
 ## Research
 
-<table>
-<tr>
-<td valign="top">
+<p align="left">
   <a href="https://github.com/gqgs/hyperbolic-honeycomb-census#gh-light-mode-only"><img src="assets/pins/hyperbolic-honeycomb-census.svg#gh-light-mode-only" alt="hyperbolic-honeycomb-census GitHub repository" width="350" /></a>
   <a href="https://github.com/gqgs/hyperbolic-honeycomb-census#gh-dark-mode-only"><img src="assets/pins/hyperbolic-honeycomb-census-dark.svg#gh-dark-mode-only" alt="hyperbolic-honeycomb-census GitHub repository" width="350" /></a>
-  <br />
-  <a href="https://github.com/gqgs/hyperbolic-honeycomb-census/blob/main/paper/manuscript.pdf">Paper</a> · <a href="https://github.com/gqgs/hyperbolic-honeycomb-census/blob/main/research/formal/FixedMetricCensus.lean">Lean proof</a>
-</td>
-<td valign="top">
   <a href="https://github.com/gqgs/971-honeycombs#gh-light-mode-only"><img src="assets/pins/971-honeycombs.svg#gh-light-mode-only" alt="971-honeycombs GitHub repository" width="350" /></a>
   <a href="https://github.com/gqgs/971-honeycombs#gh-dark-mode-only"><img src="assets/pins/971-honeycombs-dark.svg#gh-dark-mode-only" alt="971-honeycombs GitHub repository" width="350" /></a>
-  <br />
-  <a href="https://github.com/gqgs/971-honeycombs/blob/main/paper/manuscript.pdf">Paper</a> · <a href="https://github.com/gqgs/971-honeycombs/tree/main/proof">Lean proof</a>
-</td>
-</tr>
-</table>
+</p>
 
 ## Simple tools
 
