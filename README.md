@@ -6,6 +6,8 @@
   <a href="https://github.com/gqgs/hyperbolic-honeycomb-census#gh-dark-mode-only"><img src="assets/pins/hyperbolic-honeycomb-census-dark.svg#gh-dark-mode-only" alt="hyperbolic-honeycomb-census GitHub repository" width="400" /></a>
   <a href="https://github.com/gqgs/971-honeycombs#gh-light-mode-only"><img src="assets/pins/971-honeycombs.svg#gh-light-mode-only" alt="971-honeycombs GitHub repository" width="400" /></a>
   <a href="https://github.com/gqgs/971-honeycombs#gh-dark-mode-only"><img src="assets/pins/971-honeycombs-dark.svg#gh-dark-mode-only" alt="971-honeycombs GitHub repository" width="400" /></a>
+  <a href="https://github.com/gqgs/arc-agi-reproducibility#gh-light-mode-only"><img src="assets/pins/arc-agi-reproducibility.svg#gh-light-mode-only" alt="arc-agi-reproducibility GitHub repository" width="400" /></a>
+  <a href="https://github.com/gqgs/arc-agi-reproducibility#gh-dark-mode-only"><img src="assets/pins/arc-agi-reproducibility-dark.svg#gh-dark-mode-only" alt="arc-agi-reproducibility GitHub repository" width="400" /></a>
 </p>
 
 ## Simple tools
